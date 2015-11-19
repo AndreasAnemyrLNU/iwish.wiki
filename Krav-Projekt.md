@@ -11,6 +11,7 @@ Tidigare i kursen har jag testat en del skräddarsydda exceptions. Detta projekt
   
 
 ####Code-Quality
+Att kod ska se bra ut är för mig självklart. Ett av mina mål när jag skriver kod är att försöka få den förklarande. Behöver jag ta till längre metodsnamn i en controller för att återspegla ett usecase gör jag detta. Jag försöker verkligen att vara konsekvent när jag namnger både metoder och variabler. Vad gäller metodnamn så brukar jag försöka att namnet ska skvallra vilken retur som förväntas. Detta är ännu viktigare i php eftersom returtyp inte behöver deklareras (php5.6). Vilket kan vara på både gott och ont. När jag körde igenom phpDoc första gången insåg jag att jag måste skärpa mig om andra utvecklare ska förstå min kod genom eventuell dokumentation. En viktig del för bra kodkvalité i php anser jag nu är om utvecklaren anammat att använda sig av phpDocs. I framtiden ska jag testa kovalitén  för diverse moduler/ramverk genom att helt enkelt köra igenom filerna genom  phpDocumentor för att få en snabb bilda av jur projektet är byggt. Intressant tror jag! 
 
 ####Säkerhet
 
