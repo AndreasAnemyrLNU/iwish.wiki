@@ -15,4 +15,5 @@ Tidigare i kursen har jag testat en del skräddarsydda exceptions. Detta projekt
 ####Säkerhet
 
 ####Klassdiagram
-
+Klassdiagrammet är skapat i phpStorm med plantUML och dess scriptspråk.
+plantUML bygger på ett riktigt intressant språk i botten som kan visualisera olika saker, Många nya idéer dök upp här kan jag lova. Man måste inte göra klassdiagram. Klassdiagrammet per 2015-11-19. 
