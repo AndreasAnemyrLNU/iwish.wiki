@@ -1,9 +1,3 @@
-# IWISH
-No traslation to english yet...
-
-### Applikationens bakgrund och syfte:
-Att hitta ett bra och stabilt flöde i applikationsutveckling finns idag mängder av möjligheter. Primärt ligger tanken på att arbeta fram applikationer för webben. Detjag vill uppnå med IWISH är att utan tredjepartsverktyg kunna publicer filer med en känsla av ett konstant commitflöde från den lokala utvecklingsmiljön. Ett extremt "Continious Integration" flöde som vid varje publicerad fil utför en HTTP-request är något som skulle kunna se som det perfekta flödet för just IWISH. Det unika syftet med IWISH ligger i att man via ett gränssnitt från publiceringsserverns ska kunna titta på all commithistorik som genomförts till github. Det har jag löst genom att på aktuellt repsitory kopplat på en webhook som anropar ett php-script på publiceringsservern. Payloaddatatat ($_POST['payload']) kommer i form av ett JSON object som avkodas ned till kompletta objekt till php på publiseringservern. JSON-datat tolkas alltså i sin helhet som flera skräddarsydda php-objekt som sparas ned i (efter utförd serialisering)  filarkiv. Detta filarkiv blir efter automatiskt synligt i ett gränssnitt där man kan välja att integrera uppdaterad fil alternativt återställe en tidigare variant i testsyfte.
-
 ### Utvecklingsmiljö
 ####Vagrant
 För ca ett och ett halvt år sedan kom jag i kontakt med [vagrant](vagrant.com) för första gången. Vid denna tidpunkt hade jag testa installationer med LAMP etc. Det fungerade bra så länge som man bara jobbade med endast en webbapplikation. Men när man simultant utvecklar olika webbplatser med olika beroenden för respektive applikation är det en enorm fördel om man har tillgång till separata system som inte inverkar på varandra. Vagrant är rena drömmen för oss som tidigare testat andra lösningar.
