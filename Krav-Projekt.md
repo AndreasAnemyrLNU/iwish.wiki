@@ -14,6 +14,15 @@ Tidigare i kursen har jag testat en del skräddarsydda exceptions. Detta projekt
 Att kod ska se bra ut är för mig självklart. Ett av mina mål när jag skriver kod är att försöka få den förklarande. Behöver jag ta till längre metodsnamn i en controller för att återspegla ett usecase gör jag detta. Jag försöker verkligen att vara konsekvent när jag namnger både metoder och variabler. Vad gäller metodnamn så brukar jag försöka att namnet ska skvallra vilken retur som förväntas. Detta är ännu viktigare i php eftersom returtyp inte behöver deklareras (php5.6). Vilket kan vara på både gott och ont. När jag körde igenom phpDoc första gången insåg jag att jag måste skärpa mig om andra utvecklare ska förstå min kod genom eventuell dokumentation. En viktig del för bra kodkvalité i php anser jag nu är om utvecklaren anammat att använda sig av phpDocs. I framtiden ska jag testa kovalitén  för diverse moduler/ramverk genom att helt enkelt köra igenom filerna genom  phpDocumentor för att få en snabb bilda av jur projektet är byggt. Intressant tror jag! 
 
 ####Säkerhet
+Jag har haft en hel del tankar på säkerheten för hur anrop ska får göras till filer. Då tiden runnit ifrån inser jag att jag inte hinner implementera de tankar jag har till verklig kod. Men jag vill ändå återge mina tankar för vad som kan tänkas var riskabelt för applikationen. 
+
+Ex.
+Eftersom filen IndexController har som uppgift att spara ned data så borde inkommande data valideras. Det görs inte så som det är nu. Man borde även kontroller att anropet kommer från en giltigt avsändare. Detta skulle man kunna göra genom att kontroller headerdata. Men som extra säkerhet finns möjlighet att skicka med en shared secret från anropet. Sådan funktionalitet finns på Github idag. Därememot har jag ännu inte testat den skarpt.
+
+Vill man förbättra säkerheten ytterligare skulle man istället låta publiceringsservern gör anrop och hämta önskad data direkt på Github. Detta vore i säkerhetssynpunkt mycket bättre än så som lösningen är genomförd. Det skulle dock innebära en hel del förändringar i hur applikationen fungerar.
+
+Det finns en hel del att komplettera upp för applikationen skullen anses någorlunda säker. Men jag vill förtydliga med att tanken är att IWISH ska fungera som en modul under ett redan existerande admingränssnint för t.ex Prestshop eller liknande.
+
 
 ####Klassdiagram
 Klassdiagrammet är skapat i phpStorm med plantUML och dess scriptspråk.
